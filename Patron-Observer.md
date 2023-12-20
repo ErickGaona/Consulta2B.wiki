@@ -1,0 +1,1 @@
+El patrón de observador tiene dos componentes principales: sujeto y observador. Todos los observadores se suscriben al tema y, en caso de cualquier tipo de cambio, el tema es responsable de propagar esa información a todos los observadores. Como habrás adivinado, suena como una dependencia de uno a muchos entre objetos. Echemos un vistazo al diagrama UML para comprenderlo mejor. 
